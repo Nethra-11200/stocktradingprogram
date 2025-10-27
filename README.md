@@ -1,2 +1,6 @@
-# stocktradingprogram
-💹A Java-based Stock Trading Simulator that lets users buy, sell, and track stocks in market💻Built using OOP concepts, this project simulates real trading scenarios with features like📈Live market price simulation💰Buy/Sell operations with transaction tracking📊Portfolio performance analysis,data management,and console-based applications in Java🚀
+# CodeAlpha-Stock Trading Platform
+*Simulate a basic stock trading environment.
+*Add features for market data display and buy/sell operations.
+*Allow users to track portfolio performance over time
+*Use Object-Oriented Programming to manage stocks,users and transactions
+*Optionally,include file I/O or database to persist portfolio data.
