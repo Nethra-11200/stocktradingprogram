@@ -1,4 +1,5 @@
-# CodeAlpha-Stock Trading Platform
+## CodeAlpha-Stock Trading Platform
+# part of CodeAlpha Internship.
 *Simulate a basic stock trading environment.
 *Add features for market data display and buy/sell operations.
 *Allow users to track portfolio performance over time
